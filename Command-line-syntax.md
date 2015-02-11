@@ -18,7 +18,8 @@ hc [-tlS] -F <file> [-F <file>] [-F <file>] [-o <file>]
   -i, --include=<string>    include only files that match the pattern specified. 
                             It's possible to use several patterns separated by ;
   -s, --string=<string>     string to calculate hash sum for
-  -m, --hash=<string>       hash to validate file or to find initial string (crack)
+  -m, --hash=<string>       hash to validate file or to find 
+                            initial string (crack)
   -a, --dict=<string>       initial string's dictionary. All digits, upper and
                             lower case latin symbols by default
   -n, --min=<int>           set minimum length of the string to restore using 
@@ -28,7 +29,8 @@ hc [-tlS] -F <file> [-F <file>] [-F <file>] [-o <file>]
   -z, --limit=<number>      set the limit in bytes of the part of the file 
                             to calculate hash for. 
                             The whole file by default will be applied
-  -q, --offset=<number>     set start position within file to calculate hash from. 
+  -q, --offset=<number>     set start position within file 
+                            to calculate hash from. 
                             Zero by default
   -H, --search=<string>     hash to search a file that matches it
   -r, --recursively         scan directory recursively
