@@ -9,7 +9,15 @@ statement
     ;
 
 expr:
-    FOR (expr_string | expr_hash | expr_dir | expr_file | expr_file_analyze) | expr_vardef
+    FOR 
+    (
+      expr_string 
+    | expr_hash 
+    | expr_dir 
+    | expr_file 
+    | expr_file_analyze
+    ) 
+    | expr_vardef
     ;
 
 expr_vardef:
@@ -119,7 +127,9 @@ relational_expr_int
     ;
 
 assign 
-    : ID DOT ( str_attr ASSIGN_OP STRING | str_attr ASSIGN_OP ID | int_attr ASSIGN_OP INT )
+    : ID DOT ( str_attr ASSIGN_OP STRING 
+    | str_attr ASSIGN_OP ID 
+    | int_attr ASSIGN_OP INT )
     ;
  
 str_attr
