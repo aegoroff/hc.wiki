@@ -21,12 +21,15 @@ hc [-tlS] -F <file> [-F <file>] [-F <file>] [-o <file>]
   -m, --hash=<string>       hash to validate file or to find initial string (crack)
   -a, --dict=<string>       initial string's dictionary. All digits, upper and
                             lower case latin symbols by default
-  -n, --min=<int>           set minimum length of the string to restore using option crack (c). 1 by default
+  -n, --min=<int>           set minimum length of the string to restore using 
+                            option crack (c). 1 by default
   -x, --max=<int>           set maximum length of the string to restore  using
                             option crack (c). 10 by default
-  -z, --limit=<number>      set the limit in bytes of the part of the file to calculate hash for. 
+  -z, --limit=<number>      set the limit in bytes of the part of the file 
+                            to calculate hash for. 
                             The whole file by default will be applied
-  -q, --offset=<number>     set start position within file to calculate hash from. Zero by default
+  -q, --offset=<number>     set start position within file to calculate hash from. 
+                            Zero by default
   -H, --search=<string>     hash to search a file that matches it
   -r, --recursively         scan directory recursively
   -c, --crack               crack hash specified (find initial string) by option --hash (-m)
@@ -39,10 +42,12 @@ hc [-tlS] -F <file> [-F <file>] [-F <file>] [-o <file>]
       --checksumfile        output hash in file checksum format
       --noprobe             Disable hash crack time probing (how much time it may take)
       --noerroronfind       Disable error output while search files. False by default.
-  -T, --threads=<int>       the number of threads to crack hash. The half of system processors by default. 
+  -T, --threads=<int>       the number of threads to crack hash. 
+                            The half of system processors by default. 
                             The value must be between 1 and processor count.
   -h, --help                print this help and exit
-  -P, --param=<file>        path to file that will be validated using one or more queries
+  -P, --param=<file>        path to file that will be validated 
+                            using one or more queries
   -S, --syntaxonly          only validate syntax. Do not run actions
   -C, --command=<string>    query text from command line
   -F, --query=<file>        one or more query files
