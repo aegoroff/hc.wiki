@@ -32,16 +32,20 @@ hc [-tlS] -F <file> [-F <file>] [-F <file>] [-o <file>]
                             Zero by default
   -H, --search=<string>     hash to search a file that matches it
   -r, --recursively         scan directory recursively
-  -c, --crack               crack hash specified (find initial string) by option --hash (-m)
+  -c, --crack               crack hash specified (find initial string) 
+                            by option --hash (-m)
   -p, --performance         test performance by cracking 123 string hash
       --sfv                 output hash in the SFV (Simple File Verification)
                             format (false by default). Only for CRC32.
-  -o, --save=<file>         save files' hashes into the file specified instead of console.
+  -o, --save=<file>         save files' hashes into the file 
+                            specified instead of console.
   -t, --time                show calculation time (false by default)
   -l, --lower               output hash using low case (false by default)
       --checksumfile        output hash in file checksum format
-      --noprobe             Disable hash crack time probing (how much time it may take)
-      --noerroronfind       Disable error output while search files. False by default.
+      --noprobe             Disable hash crack time probing 
+                            (how much time it may take)
+      --noerroronfind       Disable error output while search files. 
+                            False by default.
   -T, --threads=<int>       the number of threads to crack hash. 
                             The half of system processors by default. 
                             The value must be between 1 and processor count.
