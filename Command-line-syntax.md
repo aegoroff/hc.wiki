@@ -1,8 +1,8 @@
 ```
-hc.exe [-rcptlh] <string> [-f <file>] [-d <string>] [-e <string>] [-i <string>] 
-       [-s <string>] [-m <string>] [-b <string>] [-a <string>] [-n <int>] 
-       [-x <int>] [-z <number>] [-q <number>] [-H <string>] [--sfv] [-o <file>] 
-       [--checksumfile] [--noprobe] [--noerroronfind] [-T <int>]
+hc [-rcptlh] <string> [-f <file>] [-d <string>] [-e <string>] [-i <string>] 
+   [-s <string>] [-m <string>] [-b <string>] [-a <string>] [-n <int>] 
+   [-x <int>] [-z <number>] [-q <number>] [-H <string>] [--sfv] [-o <file>] 
+   [--checksumfile] [--noprobe] [--noerroronfind] [-T <int>]
 
 hc [-tlS] -C <string> [-o <file>] [--checksumfile] [--sfv] 
    [--noprobe] [--noerroronfind] [-T <int>] [-P <file>]
