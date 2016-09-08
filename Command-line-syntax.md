@@ -20,6 +20,7 @@ hc [-tlS] -F <file> [-F <file>] [-F <file>] [-o <file>]
   -s, --string=<string>     string to calculate hash sum for
   -m, --hash=<string>       hash to validate file or to find 
                             initial string (crack)
+  -b, --base64hash=<string> like -m(--hash) option but hash in Base64 form.
   -a, --dict=<string>       initial string's dictionary. All digits, upper and
                             lower case latin symbols by default
   -n, --min=<int>           set minimum length of the string to restore using 
