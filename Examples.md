@@ -78,6 +78,16 @@ Restore string by it's SHA1 hash using default dictionary
 hc.exe sha1 -с -m 40BD001563085FC35165329EA1FF5C5ECBDBBEEF
 ```
 
+Same as above but simplier (switch -c not required if only -m or -b option specified)
+```
+hc.exe sha1 -m 40BD001563085FC35165329EA1FF5C5ECBDBBEEF
+```
+
+Same as above (restore string by SHA1 hash) but hash in Base64 form
+```
+hc.exe sha1 -с -b QL0AFWMIX8NRZTKeof9cXsvbvu8=
+```
+
 Restore string by it's SHA1 hash using user defined dictionary
 ```
 hc.exe sha1 -с -m 40BD001563085FC35165329EA1FF5C5ECBDBBEEF -a 0123456789
