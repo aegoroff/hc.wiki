@@ -1,4 +1,4 @@
-What is Hash Calculator? In short, it's declarative query language interpreter (or compiler in other hand) to calculate  string and file hashes. Hash Calculator features:
+Hash Calculator is the console tool that can calculate about 50 cryptographic hashes of strings and files. Hash Calculator features:
 
 * string hash calculation
 * file hash calculation, including only part file hash (defined by file part size and offset from the beginning)
@@ -13,6 +13,3 @@ Also there are:
 * Multithreading brute force restoring
 * Different case hash output (by default upper case)
 * Output in SFV format (simple file verification)
-* Support queries from command line and files
-* Support comments in queries' files
-* Variables support
