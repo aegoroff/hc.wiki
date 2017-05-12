@@ -29,7 +29,8 @@ hc [-bplh] <algorithm> hash [-m <string>] [-a <string>] [-n <int>] [-x <int>]
 
 
 
-hc [-ctlh] <algorithm> file -f <file> [-m <string>] [-z <number>] [-q <number>] [-o <file>] [--sfv]
+hc [-ctlh] <algorithm> file -f <file> [-m <string>] [-z <number>] [-q <number>] 
+   [-o <file>] [--sfv]
 
   <algorithm>               hash algorithm. See all possible values below
   -f, --file=<file>         full path to file to calculate hash sum of
