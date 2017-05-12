@@ -8,7 +8,8 @@ hc [-lh] <algorithm> string -s <string>
 
 
 
-hc [-bplh] <algorithm> hash [-m <string>] [-a <string>] [-n <int>] [-x <int>] [--noprobe] [-T <int>]
+hc [-bplh] <algorithm> hash [-m <string>] [-a <string>] [-n <int>] [-x <int>] 
+   [--noprobe] [-T <int>]
 
   <algorithm>               hash algorithm. See all possible values below
   -m, --hash=<string>       hash to restore initial string by
@@ -20,8 +21,9 @@ hc [-bplh] <algorithm> hash [-m <string>] [-a <string>] [-n <int>] [-x <int>] [-
                             default
   -p, --performance         test performance by cracking 12345 string hash
       --noprobe             Disable hash crack time probing (how much time it may take)
-  -T, --threads=<int>       the number of threads to crack hash. The half of sy
-                            stem processors by default. The value must be between 1 and processor count.
+  -T, --threads=<int>       the number of threads to crack hash. 
+                            The half of system processors by default. 
+                            The value must be between 1 and processor count.
   -l, --lower               output hash using low case (false by default)
   -h, --help                print this help and exit
 
@@ -46,7 +48,8 @@ hc [-ctlh] <algorithm> file -f <file> [-m <string>] [-z <number>] [-q <number>] 
 
 
 
-hc [-rctlh] <algorithm> dir -d <string> [-m <string>] [-e <string>] [-i <string>] [-z <number>] [-q <number>] [-H <string>] [-o <file>] [--sfv] [--noerroronfind]
+hc [-rctlh] <algorithm> dir -d <string> [-m <string>] [-e <string>] [-i <string>] 
+   [-z <number>] [-q <number>] [-H <string>] [-o <file>] [--sfv] [--noerroronfind]
 
   <algorithm>               hash algorithm. See all possible values below
   -d, --dir=<string>        full path to dir to calculate all content's hashes
