@@ -34,9 +34,11 @@ hc [-ctlh] <algorithm> file -f <file> [-m <string>] [-z <number>] [-q <number>] 
   <algorithm>               hash algorithm. See all possible values below
   -f, --file=<file>         full path to file to calculate hash sum of
   -m, --hash=<string>       hash to validate file
-  -z, --limit=<number>      set the limit in bytes of the part of the file to calculate hash for.
+  -z, --limit=<number>      set the limit in bytes of the part of the file to 
+                            calculate hash for.
                             The whole file by default will be applied
-  -q, --offset=<number>     set start position within file to calculate hash from. Zero by default
+  -q, --offset=<number>     set start position within file to calculate hash from. 
+                            Zero by default
   -c, --checksumfile        output hash in file checksum format
   -o, --save=<file>         save files' hashes into the file specified instead 
                             of console.
@@ -60,7 +62,8 @@ hc [-rctlh] <algorithm> dir -d <string> [-m <string>] [-e <string>] [-i <string>
                             It's possible to use several patterns separated by ;
   -z, --limit=<number>      set the limit in bytes of the part of the file to c
                             alculate hash for. The whole file by default will be applied
-  -q, --offset=<number>     set start position within file to calculate hash fr om. Zero by default
+  -q, --offset=<number>     set start position within file to calculate hash from. 
+                            Zero by default
   -H, --search=<string>     hash to search a file that matches it
   -r, --recursively         scan directory recursively
   -c, --checksumfile        output hash in file checksum format
