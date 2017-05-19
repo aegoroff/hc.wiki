@@ -4,6 +4,7 @@ hc [-lh] <algorithm> string -s <string>
   <algorithm>               hash algorithm. See all possible values below
   -s, --string=<string>     string to calculate hash sum for
   -l, --lower               output hash using low case (false by default)
+  -b, --base64              output hash as Base64
   -h, --help                print this help and exit
 
 
@@ -47,6 +48,7 @@ hc [-ctlh] <algorithm> file -f <file> [-m <string>] [-z <number>] [-q <number>]
       --sfv                 output hash in the SFV (Simple File Verification)  
                             format (false by default). Only for CRC32.
   -l, --lower               output hash using low case (false by default)
+  -b, --base64              output hash as Base64
   -h, --help                print this help and exit
 
 
@@ -74,6 +76,7 @@ hc [-rctlh] <algorithm> dir -d <string> [-m <string>] [-e <string>] [-i <string>
       --sfv                 output hash in the SFV (Simple File Verification)  
                             format (false by default). Only for CRC32.
   -l, --lower               output hash using low case (false by default)
+  -b, --base64              output hash as Base64
       --noerroronfind       Disable error output while search files. False by default.
   -h, --help                print this help and exit
 

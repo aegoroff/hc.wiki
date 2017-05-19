@@ -8,6 +8,11 @@ Calculate SHA1 hash of a file
 hc.exe sha1 file -f file.txt
 ```
 
+Calculate SHA1 hash of a file and output result in base64 form
+```
+hc.exe sha1 file -f file.txt -b
+```
+
 Calculate SHA1 hash of the part of the file (the first kilobyte)
 ```
 hc.exe sha1 file -f file.txt -z 1024
