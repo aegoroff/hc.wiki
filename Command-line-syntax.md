@@ -86,6 +86,7 @@ hc [-rctlh] <algorithm> dir -d <string> [-m <string>] [-e <string>] [-i <string>
     blake2b
     blake2s
     crc32
+    crc32c
     edonr256
     edonr512
     gost
