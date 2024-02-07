@@ -85,6 +85,7 @@ hc [-rctlh] <algorithm> dir -d <string> [-m <string>] [-e <string>] [-i <string>
   Supported hash algorithms:
     blake2b
     blake2s
+    blake3
     crc32
     crc32c
     edonr256
