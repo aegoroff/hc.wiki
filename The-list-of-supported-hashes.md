@@ -49,3 +49,4 @@ The app supports the following hashes:
 * NTLM
 * BLAKE 2b
 * BLAKE 2s
+* BLAKE 3
