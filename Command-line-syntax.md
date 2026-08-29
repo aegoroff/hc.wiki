@@ -1,8 +1,15 @@
+The command line is `hc <algorithm> <mode> [options]`. Algorithm names are case-insensitive.
+
 ```
-hc [-blh] <algorithm> <command> -s <string>
+hc -h
+hc sha1 -h
+hc sha1 file -h
+```
+
+```
+hc [-blh] <algorithm> string -s <string>
 
   <algorithm>               hash algorithm. See all possible values below
-  <command>                 must be string
   -s, --source=<string>     string to calculate hash sum for
   -b, --base64              output hash as Base64
   -l, --lower               output hash using low case (false by default)
@@ -10,15 +17,15 @@ hc [-blh] <algorithm> <command> -s <string>
 
 
 
-hc [-bplh] <algorithm> <command> [-s <string>] [-a <string>] [-n <int>] [-x <int>] [--noprobe] [-T <int>]
+hc [-bph] <algorithm> hash [-s <string>] [-a <string>] [-n <int>] [-x <int>] [--noprobe] [-T <int>]
 
   <algorithm>               hash algorithm. See all possible values below
-  <command>                 must be hash
-  -s, --source=<string>     hash to restore initial string by
+  -s, --source=<string>     hash to restore initial string by. Required unless -p is specified
   -b, --base64              interpret hash as Base64
   -a, --dict=<string>       initial string's dictionary. All digits, upper and
                             lower case latin symbols by default. Specify value
-                            ASCII here to use all ASCII charset as dictionary
+                            ASCII here to use all ASCII charset as dictionary.
+                            Short forms: 0-9, a-z, A-Z
   -n, --min=<int>           set minimum length of the string to restore. 1 by
                             default
   -x, --max=<int>           set maximum length of the string to restore. 10 by
@@ -28,16 +35,15 @@ hc [-bplh] <algorithm> <command> [-s <string>] [-a <string>] [-n <int>] [-x <int
                             may take)
   -T, --threads=<int>       the number of threads to crack hash. The half of
                             system processors by default. The value must be
-                            between 1 and processor count.
-  -l, --lower               output hash using low case (false by default)
+                            between 1 and processor count. GPU restore uses 1
+                            thread
   -h, --help                print this help and exit
 
 
 
-hc [-ctlbh] <algorithm> <command> -s <file> [-m <string>] [-z <number>] [-q <number>] [-o <file>] [--sfv]
+hc [-ctlbh] <algorithm> file -s <file> [-m <string>] [-z <number>] [-q <number>] [-o <file>] [--sfv]
 
   <algorithm>               hash algorithm. See all possible values below
-  <command>                 must be file
   -s, --source=<file>       full path to file to calculate hash sum of
   -m, --hash=<string>       hash to validate file
   -z, --limit=<number>      set the limit in bytes of the part of the file to
@@ -57,10 +63,9 @@ hc [-ctlbh] <algorithm> <command> -s <file> [-m <string>] [-z <number>] [-q <num
 
 
 
-hc [-rctlbh] <algorithm> <command> -s <string> [-m <string>] [-e <string>] [-i <string>] [-z <number>] [-q <number>] [-H <string>] [-o <file>] [--sfv] [--noerroronfind]
+hc [-rctlbh] <algorithm> dir -s <string> [-m <string>] [-e <string>] [-i <string>] [-z <number>] [-q <number>] [-H <string>] [-o <file>] [--sfv] [--noerroronfind]
 
   <algorithm>               hash algorithm. See all possible values below
-  <command>                 must be dir
   -s, --source=<string>     full path to dir to calculate all content's hashes
   -m, --hash=<string>       hash to validate files in directory
   -e, --exclude=<string>    exclude files that match the pattern specified. It's
@@ -89,11 +94,24 @@ hc [-rctlbh] <algorithm> <command> -s <string> [-m <string>] [-e <string>] [-i <
 
 
   Supported hash algorithms:
+    adler32
     blake2b
+    blake2b-128
+    blake2b-160
+    blake2b-224
+    blake2b-256
+    blake2b-384
     blake2s
+    blake2s-128
+    blake2s-160
+    blake2s-224
     blake3
     crc32
     crc32c
+    crc64-ecma
+    crc64-iso
+    crc64-ms
+    crc64-xz
     edonr256
     edonr512
     gost
@@ -115,6 +133,8 @@ hc [-rctlbh] <algorithm> <command> -s <string> [-m <string>] [-e <string>] [-i <
     md2
     md4
     md5
+    murmur3-128
+    murmur3-32
     ntlm
     ripemd128
     ripemd160
@@ -133,10 +153,37 @@ hc [-rctlbh] <algorithm> <command> -s <string> [-m <string>] [-e <string>] [-i <
     sha256
     sha384
     sha512
+    sha512-224
+    sha512-256
+    shake128
+    shake256
+    sm3
     snefru128
     snefru256
+    streebog256
+    streebog512
     tiger
     tiger2
     tth
     whirlpool
+    xxhash3
+    xxhash32
+    xxhash64
 ```
+
+`crc32c` is available only on x86, x86_64, and aarch64.
+
+## l2h
+
+```
+l2h [-q <query> | -f <file>] [-n]
+
+  -q, --query=<query>       query text from the command line
+  -f, --file=<file>         query from a file
+  -n, --syntax-check        parse and type-check query without executing
+  -h, --help                print this help and exit
+```
+
+If you omit `-q` and `-f`, the query is read from standard input. If both are given, `-q` is used.
+
+See [l2h](https://github.com/aegoroff/hc/wiki/l2h).

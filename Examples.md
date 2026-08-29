@@ -3,6 +3,11 @@ Calculate SHA1 hash of string 123
 hc sha1 string -s 123
 ```
 
+Calculate SHA1 hash of string 123 using low case
+```
+hc sha1 string -s 123 -l
+```
+
 Calculate SHA1 hash of a file
 ```
 hc sha1 file -s file.txt
@@ -122,3 +127,56 @@ Test performance using user defined dictionary short form (only digits)
 ```
 hc sha1 hash -p -a 0-9
 ```
+
+Restore MD5 on GPU when a device is available (no extra flag):
+
+```
+hc md5 hash -s 202CB962AC59075B964B07152D234B70 -a 0-9 -n 1 -x 5
+```
+
+## l2h
+
+Hash one file, keep only non-empty ones:
+
+```
+l2h -q "from file f in '/tmp/file' where f.size > 0 select f.md5;"
+```
+
+List SHA1 of files larger than 1000 bytes, recursively:
+
+```
+l2h -q "from dir d in '/tmp' from file f in d.tree() where f.size > 1000 select f.sha1;"
+```
+
+Find a file by a known digest:
+
+```
+l2h -q "from dir d in '/tmp' from file f in d where f.md5('d41d8cd98f00b204e9800998ecf8427e') select f.path;"
+```
+
+Hash only a byte window of a file:
+
+```
+l2h -q "from file f in '/tmp/file' select f.offset(2).limit(4).md5;"
+```
+
+Restore a digest (same as `hc md5 hash`):
+
+```
+l2h -q "from hash x in '202CB962AC59075B964B07152D234B70' select x.dict('0-9').min(1).max(3).noProbe().md5;"
+```
+
+SFV-style line for CRC32:
+
+```
+l2h -q "from file f in '/tmp/a' select { f.crc32, f.name }.sfv();"
+```
+
+Run a query from a file, or only type-check it:
+
+```
+l2h -f query.l2h
+l2h -n -f query.l2h
+```
+
+See [l2h](https://github.com/aegoroff/hc/wiki/l2h) for the language.
